@@ -1,0 +1,1 @@
+I use this project to test out various features of the Google Cast SDK. I'm generally just building apps for personal use with the various Chromecast devices that I have. I figured I'd share these examples in case anyone else finds them useful.

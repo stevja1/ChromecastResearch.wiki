@@ -1,0 +1,1 @@
+The MessageBus directory contains basic sender and receiver pages that demonstrate how custom messages can be sent from a sender to the receiver. To use this example, place your applicationId in the 'applicationId' variable within the sender app. (Currently, it contains XXXXXXXX). You may also want to customize the namespace being registered.
